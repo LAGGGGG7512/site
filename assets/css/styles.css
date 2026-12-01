@@ -7816,11 +7816,6 @@ textarea,
   border-radius: 2px;
 }
 
-.dial-tick.is-on {
-  background: #c084fc;
-  box-shadow: 0 0 8px rgba(192, 132, 252, 0.9);
-}
-
 .dial-knob {
   position: absolute;
   inset: 26px;
@@ -7848,4 +7843,36 @@ textarea,
   letter-spacing: 0.3em;
   font-size: 1rem;
   text-transform: uppercase;
+}
+
+/* ================================================================
+   NO HOVER LIGHT-UP — hovering never brightens, glows, or lifts
+   ================================================================ */
+@media (hover: hover) {
+  *:hover {
+    filter: none !important;
+    text-shadow: none !important;
+    box-shadow: none !important;
+  }
+
+  .card:hover, .project-card:hover, .blog-card:hover, .experience-card:hover, .intro-card:hover,
+  :root[data-theme="dark"] .card:hover, :root[data-theme="dark"] .project-card:hover,
+  :root[data-theme="dark"] .blog-card:hover, :root[data-theme="dark"] .experience-card:hover,
+  :root[data-theme="dark"] .intro-card:hover {
+    background: linear-gradient(120deg, rgba(47, 0, 92, 0.45), rgba(10, 0, 20, 0.6)) !important;
+    border-color: #2f005c !important;
+  }
+
+  .button:hover,
+  :root[data-theme="dark"] .button:hover {
+    background: transparent !important;
+    border-color: #2f005c !important;
+    color: #ffffff !important;
+  }
+
+  .markdown-content:not(#info-markdown) a:not([class]):hover,
+  :root[data-theme="dark"] .markdown-content:not(#info-markdown) a:not([class]):hover {
+    background: rgba(124, 58, 237, 0.35) !important;
+    color: #e9d5ff !important;
+  }
 }

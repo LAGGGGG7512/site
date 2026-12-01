@@ -28,7 +28,6 @@
     tick.style.transform = "rotate(" + i * step + "deg) translateY(-64px)";
     face.appendChild(tick);
   }
-  const ticks = Array.from(face.querySelectorAll(".dial-tick"));
 
   function label() {
     const b = buttons[current];
@@ -39,7 +38,6 @@
     knob.style.transition = animate ? "transform 0.28s cubic-bezier(0.34, 1.4, 0.64, 1)" : "none";
     knob.style.transform = "rotate(" + angle + "deg)";
     readout.textContent = "> " + label().toUpperCase();
-    ticks.forEach((t, i) => t.classList.toggle("is-on", i === current));
   }
 
   function activate(i) {

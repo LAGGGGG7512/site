@@ -7853,6 +7853,8 @@ textarea,
     filter: none !important;
     text-shadow: none !important;
     box-shadow: none !important;
+    background-color: transparent !important;
+    background-image: none !important;
   }
 
   .card:hover, .project-card:hover, .blog-card:hover, .experience-card:hover, .intro-card:hover,

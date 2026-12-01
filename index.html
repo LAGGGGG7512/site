@@ -231,6 +231,15 @@
       <canvas id="bubbles" class="bubbles-canvas" aria-hidden="true"></canvas>
       <div class="app-frame">
         <aside class="sidebar">
+          <div class="tv-dial-wrap" id="tv-dial-wrap">
+            <div class="dial-readout" id="dial-readout">&gt; introduction</div>
+            <div class="tv-dial" id="tv-dial" tabindex="0" aria-label="section dial">
+              <div class="dial-face" id="dial-face">
+                <div class="dial-knob" id="dial-knob"><div class="dial-marker"></div></div>
+              </div>
+            </div>
+            <div class="dial-caption">channel</div>
+          </div>
           <button class="nav-btn is-active" data-tab="home" data-i18n="nav.home">introduction</button>
           <button class="nav-btn" data-tab="projects" data-i18n="nav.projects">personal projects</button>
           <button class="nav-btn" data-tab="experience" data-i18n="nav.experience">experience</button>
@@ -577,5 +586,6 @@
     <script src="assets/js/theme.js?v=20260915"></script>
     <script src="assets/js/cursor.js?v=20260913b"></script>
     <script src="assets/js/script.js?v=20261012a"></script>
+    <script src="assets/js/dial.js"></script>
   </body>
 </html>

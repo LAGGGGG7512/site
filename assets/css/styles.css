@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,72,100..900;1,72,100..900&family=Libertinus+Serif+Display&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=Rubik:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Serif+SC:wght@400;700&family=Huninn&family=Kosugi+Maru&family=Noto+Sans+JP:wght@400;700&family=Nanum+Gothic:wght@400;700&family=Cairo:wght@400;700&family=Varela+Round&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,72,100..900;1,72,100..900&family=Libertinus+Serif+Display&family=Caudex:ital,wght@0,400;0,700;1,400;1,700&family=Rubik:ital,wght@0,400;0,700;1,400;1,700&family=Noto+Serif+SC:wght@400;700&family=Huninn&family=Kosugi+Maru&family=Noto+Sans+JP:wght@400;700&family=Nanum+Gothic:wght@400;700&family=Cairo:wght@400;700&family=Varela+Round&family=IBM+Plex+Mono:wght@400;500;600;700&family=VT323&display=swap');
 
 /* @font-face {
   font-family: "Inter Variable";
@@ -7728,4 +7728,124 @@ body {
 .sidebar::-webkit-scrollbar-thumb {
   background: #2f005c;
   border-radius: 4px;
+}
+
+/* ================================================================
+   TERMINAL FONT + TV CHANNEL DIAL
+   ================================================================ */
+body,
+button,
+input,
+select,
+textarea,
+.nav-btn,
+.button {
+  font-family: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, "Courier New", monospace;
+}
+
+.sidebar.has-dial .nav-btn {
+  display: none;
+}
+
+.tv-dial-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+  padding: 0.6rem 0 0.4rem;
+}
+
+.dial-readout {
+  font-family: "VT323", "IBM Plex Mono", monospace;
+  font-size: 1.5rem;
+  letter-spacing: 0.08em;
+  color: #c084fc;
+  background: #000000;
+  border: 2px solid #2f005c;
+  padding: 0.1rem 0.7rem;
+  min-width: 14ch;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  text-shadow: 0 0 6px rgba(192, 132, 252, 0.7);
+}
+
+.dial-readout::after {
+  content: "▌";
+  margin-left: 3px;
+  animation: dial-blink 1s steps(1) infinite;
+}
+
+@keyframes dial-blink {
+  50% { opacity: 0; }
+}
+
+.tv-dial {
+  position: relative;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  border: 3px solid #2f005c;
+  background: radial-gradient(circle at 35% 30%, #2a0a4d, #000000 70%);
+  box-shadow: 0 0 18px rgba(124, 58, 237, 0.35), inset 0 0 12px rgba(0, 0, 0, 0.8);
+  cursor: grab;
+  touch-action: none;
+  outline: none;
+}
+
+.tv-dial:active { cursor: grabbing; }
+
+.tv-dial:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 3px;
+}
+
+.dial-face {
+  position: absolute;
+  inset: 8px;
+}
+
+.dial-tick {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 3px;
+  height: 12px;
+  margin: -6px 0 0 -1.5px;
+  background: #2f005c;
+  border-radius: 2px;
+}
+
+.dial-tick.is-on {
+  background: #c084fc;
+  box-shadow: 0 0 8px rgba(192, 132, 252, 0.9);
+}
+
+.dial-knob {
+  position: absolute;
+  inset: 26px;
+  border-radius: 50%;
+  background: radial-gradient(circle at 35% 30%, #3b1566, #12002a 65%, #000000);
+  border: 2px solid #7c3aed;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.7), inset 0 2px 6px rgba(192, 132, 252, 0.35);
+}
+
+.dial-marker {
+  position: absolute;
+  left: 50%;
+  top: 6px;
+  width: 5px;
+  height: 26%;
+  margin-left: -2.5px;
+  background: #c084fc;
+  border-radius: 2px;
+  box-shadow: 0 0 8px rgba(192, 132, 252, 0.9);
+}
+
+.dial-caption {
+  font-family: "VT323", monospace;
+  color: #7c3aed;
+  letter-spacing: 0.3em;
+  font-size: 1rem;
+  text-transform: uppercase;
 }

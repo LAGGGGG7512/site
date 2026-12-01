@@ -7548,3 +7548,90 @@ dialog.is-closing .lightbox-card {
   .exp-modal .modal-card, .exp-modal .modal-card::after, .exp-modal-image,
   .exp-modal h3, .exp-modal .modal-meta, .exp-modal .modal-description { animation: none; }
 }
+
+/* ================================================================
+   CUSTOM THEME — black background, hollow #2f005c sidebar,
+   outlined tabs with white text, Rubik sans font.
+   Appended overrides: they win by cascade order over rules above.
+   ================================================================ */
+:root,
+:root[data-theme="dark"] {
+  --bg: #000000;
+  --panel: #000000;
+  --surface-solid: #000000;
+  --sidebar-surface: transparent;
+  --card: #050505;
+  --text: #ffffff;
+  --text-strong: #ffffff;
+  --text-soft: rgba(255, 255, 255, 0.75);
+  --border: #2f005c;
+  --hover: rgba(47, 0, 92, 0.35);
+  --code-surface: rgba(47, 0, 92, 0.25);
+  --code-toolbar-surface: rgba(47, 0, 92, 0.45);
+  --code-text-surface: #000000;
+  --shadow-strong: rgba(0, 0, 0, 0.65);
+}
+
+html,
+body {
+  background: #000000;
+}
+
+body {
+  font-family: "Rubik", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", sans-serif;
+}
+
+:lang(zh), :lang(zh-CN), :lang(zh-Hans), :lang(zh-SG),
+:lang(zh-TW), :lang(zh-HK), :lang(zh-MO), :lang(zh-Hant),
+:lang(ja), :lang(ko), :lang(el), :lang(grc),
+:lang(ru), :lang(uk), :lang(be), :lang(bg), :lang(sr), :lang(mk),
+:lang(ar), :lang(fa), :lang(he) {
+  font-family: inherit;
+}
+
+.app-frame,
+:root[data-theme="dark"] .app-frame {
+  background: #000000;
+  border-color: #2f005c;
+}
+
+.app-frame::before,
+:root[data-theme="dark"] .app-frame::before {
+  background: none;
+}
+
+.sidebar,
+:root[data-theme="dark"] .sidebar {
+  background: transparent;
+  border-right: 2px solid #2f005c;
+  outline: 2px solid #2f005c;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
+}
+
+.sidebar::before,
+:root[data-theme="dark"] .sidebar::before {
+  content: none;
+  background: none;
+  animation: none;
+}
+
+.nav-btn,
+:root[data-theme="dark"] .nav-btn {
+  background: transparent;
+  border: 2px solid #2f005c;
+  border-left: 3px solid #2f005c;
+  color: #ffffff;
+  box-shadow: none;
+}
+
+.nav-btn:hover,
+.nav-btn.is-active,
+:root[data-theme="dark"] .nav-btn:hover,
+:root[data-theme="dark"] .nav-btn.is-active {
+  background: rgba(47, 0, 92, 0.45);
+  border-color: #2f005c;
+  border-left-color: #2f005c;
+  color: #ffffff;
+  box-shadow: none;
+}

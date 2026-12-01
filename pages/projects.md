@@ -49,7 +49,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
     ],
     "links": {
       "demo": "https://example.com",
-      "github": "https://github.com/your-username"
+      "github": "https://github.com/LAGGGGG7512"
     }
   },
   {
@@ -67,7 +67,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
       "assets/images/placeholder-3.jpg"
     ],
     "links": {
-      "github": "https://github.com/your-username"
+      "github": "https://github.com/LAGGGGG7512"
     }
   },
   {
@@ -102,7 +102,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
       "assets/images/placeholder-2.jpg"
     ],
     "links": {
-      "github": "https://github.com/your-username",
+      "github": "https://github.com/LAGGGGG7512",
       "demo": "https://example.com"
     }
   }
@@ -129,7 +129,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
     ],
     "links": {
       "demo": "https://example.com",
-      "github": "https://github.com/your-username"
+      "github": "https://github.com/LAGGGGG7512"
     }
   },
   {
@@ -147,7 +147,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
       "assets/images/placeholder-3.jpg"
     ],
     "links": {
-      "github": "https://github.com/your-username"
+      "github": "https://github.com/LAGGGGG7512"
     }
   },
   {
@@ -182,7 +182,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
       "assets/images/placeholder-2.jpg"
     ],
     "links": {
-      "github": "https://github.com/your-username",
+      "github": "https://github.com/LAGGGGG7512",
       "demo": "https://example.com"
     }
   }
@@ -209,7 +209,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
     ],
     "links": {
       "demo": "https://example.com",
-      "github": "https://github.com/your-username"
+      "github": "https://github.com/LAGGGGG7512"
     }
   },
   {
@@ -227,7 +227,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
       "assets/images/placeholder-3.jpg"
     ],
     "links": {
-      "github": "https://github.com/your-username"
+      "github": "https://github.com/LAGGGGG7512"
     }
   },
   {
@@ -262,7 +262,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
       "assets/images/placeholder-2.jpg"
     ],
     "links": {
-      "github": "https://github.com/your-username",
+      "github": "https://github.com/LAGGGGG7512",
       "demo": "https://example.com"
     }
   }
@@ -289,7 +289,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
     ],
     "links": {
       "demo": "https://example.com",
-      "github": "https://github.com/your-username"
+      "github": "https://github.com/LAGGGGG7512"
     }
   },
   {
@@ -307,7 +307,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
       "assets/images/placeholder-3.jpg"
     ],
     "links": {
-      "github": "https://github.com/your-username"
+      "github": "https://github.com/LAGGGGG7512"
     }
   },
   {
@@ -342,7 +342,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
       "assets/images/placeholder-2.jpg"
     ],
     "links": {
-      "github": "https://github.com/your-username",
+      "github": "https://github.com/LAGGGGG7512",
       "demo": "https://example.com"
     }
   }
@@ -369,7 +369,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
     ],
     "links": {
       "demo": "https://example.com",
-      "github": "https://github.com/your-username"
+      "github": "https://github.com/LAGGGGG7512"
     }
   },
   {
@@ -387,7 +387,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
       "assets/images/placeholder-3.jpg"
     ],
     "links": {
-      "github": "https://github.com/your-username"
+      "github": "https://github.com/LAGGGGG7512"
     }
   },
   {
@@ -422,7 +422,7 @@ Una selezione di progetti a cui ho lavorato. Sostituisci questo paragrafo con un
       "assets/images/placeholder-2.jpg"
     ],
     "links": {
-      "github": "https://github.com/your-username",
+      "github": "https://github.com/LAGGGGG7512",
       "demo": "https://example.com"
     }
   }

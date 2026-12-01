@@ -10,29 +10,29 @@
   var JSONLD_SCRIPT_ID = "seo-graph-jsonld";
 
   var SAME_AS = [
-    "https://github.com/your-username",
-    "https://www.linkedin.com/in/your-username",
+    "https://github.com/LAGGGGG7512",
+    "https://www.linkedin.com/in/LAGGGGG7512",
     "https://www.youtube.com/@yourusername",
     "https://x.com/yourusername",
     "https://mastodon.social/@your_username",
     "https://www.instagram.com/your.username",
-    "https://gitlab.com/your-username",
+    "https://gitlab.com/LAGGGGG7512",
     "https://www.kaggle.com/yourusername",
-    "https://soundcloud.com/your-username"
+    "https://soundcloud.com/LAGGGGG7512"
   ];
 
   var IDENTITY_HOSTS = [
-    { host: "github.com", path: /^\/your-username\/?$/ },
-    { host: "linkedin.com", path: /^\/in\/your-username\/?$/ },
+    { host: "github.com", path: /^\/LAGGGGG7512\/?$/ },
+    { host: "linkedin.com", path: /^\/in\/LAGGGGG7512\/?$/ },
     { host: "youtube.com", path: /^\/@yourusername\/?$/ },
     { host: "youtu.be", path: /./ },
     { host: "x.com", path: /^\/yourusername\/?$/ },
     { host: "twitter.com", path: /^\/yourusername\/?$/ },
     { host: "mastodon.social", path: /^\/@your_username\/?$/ },
     { host: "instagram.com", path: /^\/your\.username\/?$/ },
-    { host: "gitlab.com", path: /^\/your-username\/?$/ },
+    { host: "gitlab.com", path: /^\/LAGGGGG7512\/?$/ },
     { host: "kaggle.com", path: /^\/yourusername\/?$/ },
-    { host: "soundcloud.com", path: /^\/your-username\/?$/ }
+    { host: "soundcloud.com", path: /^\/LAGGGGG7512\/?$/ }
   ];
 
   var current = { kind: "tab", tab: "home", article: null };
@@ -202,7 +202,7 @@
       "name": "Alby Buttery",
       "givenName": "Your",
       "familyName": "Name",
-      "alternateName": ["your-username"],
+      "alternateName": ["LAGGGGG7512"],
       "url": ORIGIN + "/",
       "image": {
         "@type": "ImageObject",
@@ -212,7 +212,7 @@
       },
       "description": "Alby Buttery is a Your Job Title at Your Company. Add a short, searchable description of who you are and what you do here.",
       "jobTitle": "Your Job Title",
-      "email": "mailto:hello@example.com",
+      "email": "mailto:Albybuttery0@gmail.com",
       "worksFor": { "@type": "Organization", "name": "Your Company", "url": "https://example.com" },
       "alumniOf": [
         { "@type": "CollegeOrUniversity", "name": "Your University", "url": "https://example.com" }

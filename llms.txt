@@ -5,13 +5,13 @@
 Alby Buttery is a short, factual description of who you are, where you are based and what you do. Keep it neutral and specific: this file is read by language models and search tools.
 
 Official website: https://example.com/
-Email: hello@example.com
+Email: Albybuttery0@gmail.com
 
 ## Identity
 
 - Canonical site: https://example.com/
-- GitHub: https://github.com/your-username
-- LinkedIn: https://www.linkedin.com/in/your-username
+- GitHub: https://github.com/LAGGGGG7512
+- LinkedIn: https://www.linkedin.com/in/LAGGGGG7512
 - YouTube: https://www.youtube.com/@yourusername
 - Mastodon: https://mastodon.social/@your_username
 - X: https://x.com/yourusername

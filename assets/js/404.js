@@ -46,7 +46,7 @@ const ROTATION_EFFECT_ALIASES = {
 let markdownRotationControllers = [];
 
 function getFallback404Markdown() {
-  return `## Looks like this link wandered off\n\nThe page you requested does not exist, or moved to a new location.\n\n- Head back to [the homepage](${SITE_ROOT})\n- Visit [my GitHub profile](https://github.com/your-username)\n- Or check your URL for typos\n`;
+  return `## Looks like this link wandered off\n\nThe page you requested does not exist, or moved to a new location.\n\n- Head back to [the homepage](${SITE_ROOT})\n- Visit [my GitHub profile](https://github.com/LAGGGGG7512)\n- Or check your URL for typos\n`;
 }
 
 function escapeHtml(value) {

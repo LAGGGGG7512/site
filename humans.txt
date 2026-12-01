@@ -2,9 +2,9 @@
 Name: Alby Buttery
 Location: Your City, Your Country
 Site: https://example.com/
-Contact: hello@example.com
-GitHub: https://github.com/your-username
-LinkedIn: https://www.linkedin.com/in/your-username
+Contact: Albybuttery0@gmail.com
+GitHub: https://github.com/LAGGGGG7512
+LinkedIn: https://www.linkedin.com/in/LAGGGGG7512
 
 /* SITE */
 Standards: HTML5, CSS3, JSON-LD, Schema.org Person

@@ -57,7 +57,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2025",
     "description": "Short description of the second resource.",
-    "link": "https://github.com/your-username/notes",
+    "link": "https://github.com/LAGGGGG7512/notes",
     "linkLabel": "view on github",
     "tags": [
       "notes",
@@ -70,7 +70,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2024",
     "description": "Short description of the third resource.",
-    "link": "https://github.com/your-username/cheat-sheet",
+    "link": "https://github.com/LAGGGGG7512/cheat-sheet",
     "linkLabel": "view on github",
     "tags": [
       "cheat-sheet",
@@ -83,7 +83,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2023",
     "description": "Short description of the fourth resource.",
-    "link": "https://github.com/your-username/template",
+    "link": "https://github.com/LAGGGGG7512/template",
     "linkLabel": "view on github",
     "tags": [
       "template",
@@ -115,7 +115,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2025",
     "description": "Brève description de la deuxième ressource.",
-    "link": "https://github.com/your-username/notes",
+    "link": "https://github.com/LAGGGGG7512/notes",
     "linkLabel": "voir sur github",
     "tags": [
       "notes",
@@ -128,7 +128,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2024",
     "description": "Brève description de la troisième ressource.",
-    "link": "https://github.com/your-username/cheat-sheet",
+    "link": "https://github.com/LAGGGGG7512/cheat-sheet",
     "linkLabel": "voir sur github",
     "tags": [
       "cheat-sheet",
@@ -141,7 +141,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2023",
     "description": "Brève description de la quatrième ressource.",
-    "link": "https://github.com/your-username/template",
+    "link": "https://github.com/LAGGGGG7512/template",
     "linkLabel": "voir sur github",
     "tags": [
       "template",
@@ -173,7 +173,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2025",
     "description": "第二个资源的简短描述。",
-    "link": "https://github.com/your-username/notes",
+    "link": "https://github.com/LAGGGGG7512/notes",
     "linkLabel": "在 github 查看",
     "tags": [
       "notes",
@@ -186,7 +186,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2024",
     "description": "第三个资源的简短描述。",
-    "link": "https://github.com/your-username/cheat-sheet",
+    "link": "https://github.com/LAGGGGG7512/cheat-sheet",
     "linkLabel": "在 github 查看",
     "tags": [
       "cheat-sheet",
@@ -199,7 +199,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2023",
     "description": "第四个资源的简短描述。",
-    "link": "https://github.com/your-username/template",
+    "link": "https://github.com/LAGGGGG7512/template",
     "linkLabel": "在 github 查看",
     "tags": [
       "template",
@@ -231,7 +231,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2025",
     "description": "二つ目のリソースの短い説明。",
-    "link": "https://github.com/your-username/notes",
+    "link": "https://github.com/LAGGGGG7512/notes",
     "linkLabel": "github で見る",
     "tags": [
       "notes",
@@ -244,7 +244,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2024",
     "description": "三つ目のリソースの短い説明。",
-    "link": "https://github.com/your-username/cheat-sheet",
+    "link": "https://github.com/LAGGGGG7512/cheat-sheet",
     "linkLabel": "github で見る",
     "tags": [
       "cheat-sheet",
@@ -257,7 +257,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2023",
     "description": "四つ目のリソースの短い説明。",
-    "link": "https://github.com/your-username/template",
+    "link": "https://github.com/LAGGGGG7512/template",
     "linkLabel": "github で見る",
     "tags": [
       "template",
@@ -289,7 +289,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2025",
     "description": "Breve descrizione della seconda risorsa.",
-    "link": "https://github.com/your-username/notes",
+    "link": "https://github.com/LAGGGGG7512/notes",
     "linkLabel": "vedi su github",
     "tags": [
       "notes",
@@ -302,7 +302,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2024",
     "description": "Breve descrizione della terza risorsa.",
-    "link": "https://github.com/your-username/cheat-sheet",
+    "link": "https://github.com/LAGGGGG7512/cheat-sheet",
     "linkLabel": "vedi su github",
     "tags": [
       "cheat-sheet",
@@ -315,7 +315,7 @@ Usa i filtri qui sotto per restringere per tipo o tag.
     "source": "Alby Buttery",
     "year": "2023",
     "description": "Breve descrizione della quarta risorsa.",
-    "link": "https://github.com/your-username/template",
+    "link": "https://github.com/LAGGGGG7512/template",
     "linkLabel": "vedi su github",
     "tags": [
       "template",

@@ -20,7 +20,7 @@
   const n = buttons.length;
   const step = 360 / n;
   let current = Math.max(0, buttons.findIndex((b) => b.classList.contains("is-active")));
-  let angle = current * step;
+  let angle = -current * step;
 
   for (let i = 0; i < n; i++) {
     const tick = document.createElement("div");
@@ -44,7 +44,7 @@
 
   function activate(i) {
     current = ((i % n) + n) % n;
-    angle = current * step;
+    angle = -current * step;
     render(true);
     buttons[current].click();
     readout.textContent = "> " + label().toUpperCase();
@@ -82,7 +82,7 @@
     if (!dragging) return;
     dragging = false;
     if (!moved) { activate(current + 1); return; }
-    activate(Math.round(angle / step));
+    activate(Math.round(-angle / step));
   }
   dial.addEventListener("pointerup", endDrag);
   dial.addEventListener("pointercancel", endDrag);
@@ -98,7 +98,7 @@
     const idx = buttons.findIndex((b) => b.classList.contains("is-active"));
     if (idx >= 0 && idx !== current) {
       current = idx;
-      angle = current * step;
+      angle = -current * step;
       render(true);
     }
     readout.textContent = "> " + label().toUpperCase();
